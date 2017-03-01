@@ -1,4 +1,12 @@
-**1. How to build/install from source code**
+**1. What is KSmoothDock**
+
+KSmoothDock is a cool desktop panel with parabolic zooming effect for KDE desktop, written in C++.
+
+Past versions (1.x, 2.x, 3.x, 4.x) were written for KDE 3 and supports launchers, pager, tasks and clock.
+
+The current version (5.0) is a major rewrite for KDE Plasma 5. It depends on Qt 5 and KDE Frameworks 5. Currently the panel only supports launchers (including a Show Desktop item), but other features will be considered. Please see [Issues](https://github.com/dangvd/ksmoothdock/issues) for more details.
+
+**2. How to build/install from source code**
 
 To build, run:  
 `$ cmake src`  
@@ -7,14 +15,20 @@ To build, run:
 Then, to install, run:  
 `$ sudo make install`
 
-**2. Initial set-up**
+**3. Initial set-up**
 
 When KSmoothDock runs for the first time, a welcome dialog will be displayed. Select the initial panel position to start.
 
-**3. Edit the launchers**
+**4. Edit the launchers**
 
-KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The set of launchers will then be opened in the Dolphin file manager. They are just the standard Desktop link and you can add, drag-drop in new ones or edit them in Dolphin to change the icon, name and command.
+KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The set of launchers will then be opened in the Dolphin file manager. They are just the standard Desktop links and you can add, drag-drop in new ones or edit them in Dolphin to change the icon, name and command. There's a special internal command for the Show Desktop item: SHOW_DESKTOP.
 
 To reflect the changes, right click on the KSmoothDock panel and select "Reload".
 
-**4. Set the panel position on the screen**
+**5. Set the panel position on the screen**
+
+To set the panel position, right click on the panel and select "Position".
+
+**6. Settings**
+
+To edit the settings, right click on the panel and select "Settings". A config dialog will be displayed and you can change various settings such as minimum/maximum icon size, background color etc.
