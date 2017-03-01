@@ -4,7 +4,7 @@ KSmoothDock is a cool desktop panel with parabolic zooming effect for KDE deskto
 
 Past versions (1.x, 2.x, 3.x, 4.x) were written for KDE 3 and supports launchers, pager, tasks and clock.
 
-The current version (5.0) is a major rewrite for KDE Plasma 5. It depends on Qt 5 and KDE Frameworks 5. Currently the panel only supports launchers (including a Show Desktop item), but other features will be considered. Please see [Issues](https://github.com/dangvd/ksmoothdock/issues) for more details.
+The current version (5.0) is a major rewrite for KDE Plasma 5. It depends on Qt 5 and KDE Frameworks 5. Currently the panel only supports launchers (including a Show Desktop item), but more features will be considered. Please see [Issues](https://github.com/dangvd/ksmoothdock/issues) for more details.
 
 **2. How to build/install from source code**
 
