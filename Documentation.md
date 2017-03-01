@@ -7,13 +7,20 @@ Past versions (1.x, 2.x, 3.x, 4.x) were written for KDE 3 and supports launchers
 The current version (5.0) is a major rewrite for KDE Plasma 5. It depends on Qt 5 and KDE Frameworks 5. Currently the panel only supports launchers (including a Show Desktop item), but more features will be considered. Please see [Issues](https://github.com/dangvd/ksmoothdock/issues) for more details.
 
 **2. How to build/install from source code**
+First, make sure you have Qt 5 and KDE Frameworks 5 development packages installed.
 
-To build, run:  
+To build, extract the ksmoothdock-5.0.tar.gz file, then, from within the extracted ksmoothdock-5.0 directory, run:  
 `$ cmake src`  
-`$ make`
+`$ make`  
 
-Then, to install, run:  
-`$ sudo make install`
+You can now start the program by running the ksmoothdock binary created in that directory, i.e.:  
+`$ ./ksmoothdock`  
+
+You can also install the program by running:  
+`$ sudo make install`  
+
+After this installation (which basically copies the binary from ksmoothdock-5.0 directory to the BIN directory e.g. /usr/local/bin), you can run this command from any directory to start the program:  
+`$ ksmoothdock`  
 
 **3. Initial set-up**
 
