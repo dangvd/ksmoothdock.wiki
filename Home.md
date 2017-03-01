@@ -1,6 +1,6 @@
 Welcome to the KSmoothDock wiki!
 
-For latest releases, please visit [Releases](https://github.com/dangvd/ksmoothdock/releases) page.
+For latest releases, please visit [this page](https://store.kde.org/p/1081169/).
 
 For documentation, please visit [Documentation](https://github.com/dangvd/ksmoothdock/wiki/Documentation).
 
