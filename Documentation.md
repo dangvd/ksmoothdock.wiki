@@ -29,7 +29,7 @@ When KSmoothDock runs for the first time, a welcome dialog will be displayed. Se
 
 **4. Edit the launchers**
 
-KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The set of launchers will then be opened in the Dolphin file manager. They are just the standard Desktop links and you can add, drag-drop in new ones or edit them in Dolphin to change the icon, name and command. There's a special internal command for the Show Desktop item: SHOW_DESKTOP.
+KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The set of launchers will then be opened in the Dolphin file manager. They are just standard Link-to-Application files (.desktop files) and you can add, drag-drop in new ones or edit them in Dolphin to change the icon, name and command. There's a special internal command for the Show Desktop item: SHOW_DESKTOP.
 
 To reflect the changes, right click on the KSmoothDock panel and select "Reload".
 
