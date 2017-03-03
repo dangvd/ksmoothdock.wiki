@@ -10,7 +10,7 @@ The current version (5.0) is a major rewrite for KDE Plasma 5. It depends on Qt 
 
 First, make sure you have Qt 5 and KDE Frameworks 5 development packages installed.
 
-To build, extract the ksmoothdock-5.0.tar.gz file, then, from within the extracted ksmoothdock-5.0 directory, run:  
+To build, extract the ksmoothdock-5.0.x.tar.gz file, then, from within the extracted ksmoothdock-5.0.x directory, run:  
 `$ cmake src`  
 `$ make`  
 
@@ -20,7 +20,7 @@ You can now start the program by running the ksmoothdock binary created in that 
 You can also install the program by running:  
 `$ sudo make install`  
 
-After this installation (which basically copies the binary from ksmoothdock-5.0 directory to the BIN directory e.g. /usr/local/bin), you can run this command from any directory to start the program:  
+After this installation (which basically copies the binary from ksmoothdock-5.0.x directory to the BIN directory e.g. /usr/local/bin), you can run this command from any directory to start the program:  
 `$ ksmoothdock`  
 
 **3. Initial set-up**
