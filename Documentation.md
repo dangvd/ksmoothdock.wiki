@@ -41,9 +41,15 @@ To set the panel position, right click on the panel and select "Position".
 
 To edit the settings, right click on the panel and select "Settings". A config dialog will be displayed and you can change various settings such as minimum/maximum icon size, background color etc.
 
-**7. Enable Pager**
+**7. Pager**
 
 To enable the pager, right click on the panel and select "Extra Components" then "Pager".
+
+Pager features:
+* Can be turned on/off pager from KSmoothDock's context menu
+* Clicking on a desktop icon switches to that virtual desktop, or, if it's already the current desktop, shows/hides the desktop
+* Can set different wallpapers for each desktop (this requires Plasma desktop widgets to stay unlocked)
+* If individual wallpapers are set, the icons will be the mini version of the wallpapers
 
 **8. Set different wallpapers for each desktop**
 
