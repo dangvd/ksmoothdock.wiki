@@ -58,3 +58,7 @@ Pager features:
 **9. Set different wallpapers for each desktop**
 
 Right click on a desktop icon on the pager, and select "Set Wallpaper For Desktop X" and choose the image for the wallpaper. Note that this requires Plasma desktop widgets to stay unlocked.
+
+**10. Config location**
+
+KSmoothDock's config directory is $HOME/.ksmoothdock
