@@ -20,10 +20,10 @@ You can now start the program by running the ksmoothdock binary created in that 
 You can also install the program by running:  
 `$ sudo make install`  
 
-After the installation, KSmoothDock can be launched from the Application Menu (Utilities category), or from the command line:
+After the installation, KSmoothDock can be launched from the Application Menu (Utilities category), or from the command line:  
 `$ ksmoothdock`
 
-To uninstall, run:
+To uninstall, run:  
 `$ sudo make uninstall`
 
 **3. Initial set-up**
