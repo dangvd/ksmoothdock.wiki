@@ -1,3 +1,15 @@
+**Table of Contents**  
+[1. What is KSmoothDock](#whatIsKSmoothDock)  
+[2. How to build/install from source code](#howToBuildInstall)  
+[3. Initial set-up](#initialSetUp)  
+[4. Edit the launchers](#editTheLaunchers)  
+[5. Set the panel position on the screen](#panelPosition)  
+[6. Auto Hide](#autoHide)  
+[7. Settings](#settings)  
+[8. Pager](#pager)  
+[9. Set different wallpapers for each desktop](#wallpaper)  
+[10. Config location](#configLocation)  
+
 <a name=whatIsKSmoothDock>**1. What is KSmoothDock**</a>
 
 KSmoothDock is a cool desktop panel with parabolic zooming effect for KDE Plasma 5. While visually it is inspired by Mac OS X's Dock, it aims to follow the traditional Linux model of desktop panel with application menu, launchers, pager, taskbar and system tray. Currently KSmoothDock only supports launchers and pager, and is meant to use in conjunction with a Plasma 5 panel that provides application menu, taskbar and system tray.
