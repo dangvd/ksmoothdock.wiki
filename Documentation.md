@@ -2,7 +2,7 @@
 [1. What is KSmoothDock](#whatIsKSmoothDock)  
 [2. How to build/install from source code](#howToBuildInstall)  
 [3. Initial set-up](#initialSetUp)  
-[4. Edit the launchers](#editTheLaunchers)  
+[4. Edit launchers](#editLaunchers)  
 [5. Set the panel position on the screen](#panelPosition)  
 [6. Auto Hide](#autoHide)  
 [7. Settings](#settings)  
@@ -42,11 +42,11 @@ To uninstall, run:
 
 When KSmoothDock runs for the first time, a welcome dialog will be displayed. Select the initial panel position to start.
 
-<a name=editTheLaunchers>**4. Edit the launchers**</a>
+<a name=editLaunchers>**4. Edit launchers**</a>
 
-KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The Edit Launchers dialog will be displayed and you can add/remove/edit the launchers.
+KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The Edit Launchers dialog will be displayed and you can add/remove/edit launchers.
 
-<a name=editTheLaunchers_dragAndDrop>**Note:**</a> You can use drag and drop within the launcher list to reorder the launchers, or drag and drop from an external source such as K Menu to create new launchers.
+<a name=editLaunchers_dragAndDrop>**Note:**</a> You can use drag and drop within the launcher list to reorder the launchers, or drag and drop from an external source such as K Menu to create new launchers.
 
 <a name=panelPosition>**5. Set the panel position on the screen**</a>
 
