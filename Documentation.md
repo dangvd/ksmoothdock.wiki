@@ -16,7 +16,7 @@ KSmoothDock is a cool desktop panel with parabolic zooming effect for KDE Plasma
 
 KSmoothDock is written in C++ and depends on Qt 5 and KDE Frameworks 5.
 
-Historical note: Past versions (1.x, 2.x, 3.x, 4.x) were written for KDE 3 desktop.
+Historical note: Past versions (1.x, 2.x, 3.x, 4.x) were written for KDE 3.
 
 <a name=howToBuildInstall>**2. How to build/install from source code**</a>
 
