@@ -46,7 +46,7 @@ When KSmoothDock runs for the first time, a welcome dialog will be displayed. Se
 
 KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The Edit Launchers dialog will be displayed and you can add/remove/edit the launchers.
 
-<a name=editTheLaunchers_dragDrop>Note:</a> You can use drag and drop within the launcher list to reorder the launchers, or drag and drop from an external source such as K Menu to create new launchers.
+<a name=editTheLaunchers_dragAndDrop>Note:</a> You can use drag and drop within the launcher list to reorder the launchers, or drag and drop from an external source such as K Menu to create new launchers.
 
 <a name=panelPosition>**5. Set the panel position on the screen**</a>
 
