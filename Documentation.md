@@ -22,7 +22,7 @@ Historical note: Past versions (1.x, 2.x, 3.x, 4.x) were written for KDE 3.
 
 First, make sure you have Qt 5 and KDE Frameworks 5 development packages installed.
 
-To build, extract the ksmoothdock-5.4.tar.gz file, then, from within the extracted ksmoothdock-5.4 directory, run:  
+To build, extract the ksmoothdock-5.5.tar.gz file, then, from within the extracted ksmoothdock-5.5 directory, run:  
 `$ cmake src`  
 `$ make`  
 
