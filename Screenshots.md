@@ -15,4 +15,5 @@ Screenshot 4: Edit Launchers dialog
 ![](https://cn.pling.com/img/5/3/9/2/8c3596f5cde4b4ae2ab488fa603a72250af3.jpg)
 
 Screenshot 5: Panel Settings dialog and KSmoothDock running with full background transparency and without border.
+
 ![](https://cn.pling.com/img/e/3/b/2/276a5e6e3c5b9b5a303be632782004066464.jpg)
