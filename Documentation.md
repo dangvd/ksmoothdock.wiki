@@ -20,7 +20,7 @@ Historical note: Past versions (1.x, 2.x, 3.x, 4.x) were written for KDE 3.
 
 <a name=howToInstall>**2. How to install**</a>
 
-You can either install from a binary package or from the source code package. The latest packages are available from the Download link on the homepage: [https://dangvd.github.io/ksmoothdock](https://dangvd.github.io/ksmoothdock)
+You can either install from a binary package or from the source code package. The latest packages are available from the Download link on the [homepage](https://dangvd.github.io/ksmoothdock).
 
 **Option 1.** (Preferably) Download and install from a **binary package**: Currently there is a DEB package for the Debian distribution and its derivatives (Ubuntu, Mint etc).
 - To install the DEB package, use dpkg/apt command, or, simply click on the DEB package from the file manager to launch the default package installer (e.g. QApt)
