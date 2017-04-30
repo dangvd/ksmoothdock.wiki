@@ -81,7 +81,9 @@ Pager features:
 
 <a name=wallpaper>**9. Set different wallpapers for each desktop**</a>
 
-Right click on a desktop icon on the pager, and select "Set Wallpaper For Desktop X" and choose the image for the wallpaper. Note that this requires Plasma desktop widgets to stay unlocked.
+Right click on a desktop icon on the pager, and select "Set Wallpaper For Desktop X" and choose the image for the wallpaper.
+
+**Note:** this requires Plasma desktop widgets to stay unlocked. It's because KDE Plasma 5 doesn't support different wallpapers for each desktop, so KSmoothDock has to get around it by changing the wallpaper whenever the user changes their virtual desktop. And KDE Plasma 5 only allows the wallpaper to be changed programmatically if the desktop widgets are unlocked.
 
 <a name=configLocation>**10. Config location**</a>
 
