@@ -24,8 +24,8 @@ You can either install from a binary package or from the source code package. Th
 
 **Option 1.** (Preferably) Download and install from a **binary package**: Currently there is a DEB package for the Debian distribution and its derivatives (Ubuntu, Mint etc).
 - To install the DEB package, use dpkg/apt command, or, simply click on the DEB package from the file manager to launch the default package installer (e.g. QApt)
-- After the installation, KSmoothDock can be launched from the Application Menu (Utilities category), or from the command line by running:
-$ ksmoothdock
+- After the installation, KSmoothDock can be launched from the Application Menu (Utilities category), or from the command line by running:  
+`$ ksmoothdock`
 
 **Option 2.** If you want to install from the **source code** (for example, if a package for your Linux distribution is not available), download the source code package and follow the steps below:
 
