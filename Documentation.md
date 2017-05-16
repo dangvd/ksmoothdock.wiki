@@ -7,7 +7,7 @@
 [6. Auto Hide](#autoHide)  
 [7. Settings](#settings)  
 [8. Pager](#pager)  
-[9. Set different wallpapers for each desktop](#wallpaper)  
+[9. Set a different wallpaper for each desktop](#wallpaper)  
 [10. Config location](#configLocation)  
 
 <a name=whatIsKSmoothDock>**1. What is KSmoothDock**</a>
@@ -76,14 +76,14 @@ To enable the pager, right click on the panel and select "Extra Components" then
 Pager features:
 * Can be turned on/off from KSmoothDock's context menu
 * Clicking on a desktop icon switches to that virtual desktop, or, if it's already the current desktop, shows/hides the desktop
-* Can set different wallpapers for each desktop (this requires Plasma desktop widgets to stay unlocked)
+* Can set a different wallpaper for each desktop (this requires Plasma desktop widgets to stay unlocked)
 * If individual wallpapers are set, the icons will be the mini version of the wallpapers
 
-<a name=wallpaper>**9. Set different wallpapers for each desktop**</a>
+<a name=wallpaper>**9. Set a different wallpaper for each desktop**</a>
 
-Right click on a desktop icon on the pager, and select "Set Wallpaper For Desktop X" and choose the image for the wallpaper.
+Right click on a desktop icon on the pager, and select "Set Wallpaper for Desktop X" and choose the image for the wallpaper.
 
-**Note:** This requires Plasma desktop widgets to stay unlocked. It's because KDE Plasma 5 doesn't support different wallpapers for each desktop, so KSmoothDock has to get around it by changing the wallpaper whenever the user changes their virtual desktop. And KDE Plasma 5 only allows the wallpaper to be changed programmatically if the desktop widgets are unlocked.
+**Note:** This requires Plasma desktop widgets to stay unlocked. It's because KDE Plasma 5 doesn't support setting a different wallpaper for each desktop, so KSmoothDock has to get around it by changing the wallpaper whenever the user changes their virtual desktop. And KDE Plasma 5 only allows the wallpaper to be changed programmatically if the desktop widgets are unlocked.
 
 <a name=configLocation>**10. Config location**</a>
 
