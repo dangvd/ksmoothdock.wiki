@@ -8,7 +8,9 @@
 [7. Settings](#settings)  
 [8. Pager](#pager)  
 [9. Set different wallpapers for different desktops](#wallpaper)  
-[10. Config location](#configLocation)  
+[10. Clock](#clock)  
+[11. Multi-screen](#multiScreen)  
+[12. Config location](#configLocation)  
 
 <a name=whatIsKSmoothDock>**1. What is KSmoothDock**</a>
 
@@ -31,7 +33,7 @@ You can either install from a binary package or from the source code package. Th
 
 First, make sure you have Qt 5 and KDE Frameworks 5 development packages installed.
 
-To build, extract the ksmoothdock-5.5.tar.gz file, then, from within the extracted ksmoothdock-5.5 directory, run:  
+To build, extract the ksmoothdock-5.6.tar.gz file, then, from within the extracted ksmoothdock-5.6 directory, run:  
 `$ cmake src`  
 `$ make`  
 
@@ -85,6 +87,19 @@ Right click on a desktop icon on the pager, and select "Set Wallpaper for Deskto
 
 **Note:** This requires Plasma desktop widgets to stay unlocked. It's because KDE Plasma 5 doesn't support setting different wallpapers for different desktops (see the [bug entry](https://bugs.kde.org/show_bug.cgi?id=341143)), so KSmoothDock has to get around it by changing the wallpaper whenever the user changes their virtual desktop. And KDE Plasma 5 only allows the wallpaper to be changed programmatically if the desktop widgets are unlocked.
 
-<a name=configLocation>**10. Config location**</a>
+<a name=clock>**10. Clock**</a>
+
+To enable the clock, right click on the panel and select "Extra Components" then "Clock".
+
+Clock features:
+* Can be turned on/off from KSmoothDock's context menu
+* Left click on the clock shows calendar
+* Right click on the clock shows clock's context menu with 24/12 clock format option and date&time settings
+
+<a name=multiScreen>**11. Multi-screen**</a>
+
+To set the screen that the panel resides on, right click on the panel and select "Screen".
+
+<a name=configLocation>**12. Config location**</a>
 
 KSmoothDock's config directory is $HOME/.ksmoothdock
