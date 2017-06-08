@@ -120,4 +120,4 @@ KSmoothDock's config directory is $HOME/.ksmoothdock
 
 <a name=FAQs>**14. FAQs**</a>
 
-For FAQs, please visit [FAQs](https://github.com/dangvd/ksmoothdock/wiki/FAQs)
+Please visit [FAQs](https://github.com/dangvd/ksmoothdock/wiki/FAQs)
