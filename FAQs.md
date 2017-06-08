@@ -1,4 +1,4 @@
-1. What is the difference between KSmoothDock and other docks such as Latte Dock or Docky, Cairo Dock, Plank?
+**1. What is the difference between KSmoothDock and other docks such as Latte Dock or Docky, Cairo Dock, Plank?**
 
 The main difference is that KSmoothDock aims to follow the traditional Linux model of desktop panel with application menu, launchers, pager, taskbar, system tray rather than Mac OS X's Dock's way of task management (that Latte Dock, Docky, Cairo Dock and Plank follow).
 
@@ -10,9 +10,9 @@ Second, KSmoothDock focuses on being simple and easy to use, and is not planning
 
 The differences are more of a personal taste though, so one might like one or the other.
 
-2. Does KSmoothDock run on other desktops?
+**2. Does KSmoothDock run on other Linux desktop environments?**
 
-KSmoothDock depends on Qt 5 and KDE Frameworks 5 only so it does run on other desktops such as Xfce or Cinnamon.
+KSmoothDock depends on Qt 5 and KDE Frameworks 5 only so it does run on other desktop environments such as Xfce or Cinnamon.
 
 However, some features are currently only implemented for KDE Plasma 5, such as:
 - Setting different wallpapers for different desktops
