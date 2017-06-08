@@ -3,6 +3,7 @@ Screenshot 1: KSmoothDock running on the bottom of the screen with the parabolic
 ![](https://cn.pling.com/img/6/c/0/e/7a4eeebaa32a8f450f11fb9ead4bd4bb1d28.jpg)
 
 Screenshot 2: The application menu in action.
+
 ![](https://cn.pling.com/img/5/b/0/7/4c04bc1921714824ecdaf3c38f1fbe2b6232.jpg)
 
 Screenshot 3: Pager icons zoomed in.
