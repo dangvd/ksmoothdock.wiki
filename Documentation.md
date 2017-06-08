@@ -6,11 +6,13 @@
 [5. Set the panel position on the screen](#panelPosition)  
 [6. Auto Hide](#autoHide)  
 [7. Settings](#settings)  
-[8. Pager](#pager)  
-[9. Set different wallpapers for different desktops](#wallpaper)  
-[10. Clock](#clock)  
-[11. Multi-screen](#multiScreen)  
-[12. Config location](#configLocation)  
+[8. Application Menu](#applicationMenu)  
+[9. Pager](#pager)  
+[10. Set different wallpapers for different desktops](#wallpaper)  
+[11. Clock](#clock)  
+[12. Multi-screen](#multiScreen)  
+[13. Config location](#configLocation)  
+[14. FAQs](#FAQs)  
 
 <a name=whatIsKSmoothDock>**1. What is KSmoothDock**</a>
 
@@ -33,7 +35,7 @@ You can either install from a binary package or from the source code package. Th
 
 First, make sure you have Qt 5 and KDE Frameworks 5 development packages installed.
 
-To build, extract the ksmoothdock-5.6.tar.gz file, then, from within the extracted ksmoothdock-5.6 directory, run:  
+To build, extract the ksmoothdock-5.7.tar.gz file, then, from within the extracted ksmoothdock-5.7 directory, run:  
 `$ cmake src`  
 `$ make`  
 
@@ -71,7 +73,18 @@ This feature can be turned on/off from the context menu. If turned on, the dock 
 
 To edit the settings, right click on the panel and select "Settings". A config dialog will be displayed and you can change various settings such as minimum/maximum icon size, background color etc.
 
-<a name=pager>**8. Pager**</a>
+<a name=applicationMenu>**8. Application Menu**</a>
+This is enabled by default, but to enable/disable it, right click on the panel and select "Extra Components" then "Application Menu".
+
+Features:
+* Traditional cascading application menu, organized by categories
+* Special menus/items such as Session, Power and Search (using krunner)
+* Consistent look with the dock
+* Automatically showing part of the screen to improve menu readability with translucent effect.
+* Supporting drag action (dragging the menu items from the application menu to other destinations)
+* Automatically updating itself when the desktop entries have changed
+
+<a name=pager>**9. Pager**</a>
 
 To enable the pager, right click on the panel and select "Extra Components" then "Pager".
 
@@ -81,13 +94,13 @@ Pager features:
 * Can set different wallpapers for different desktops (this requires Plasma desktop widgets to stay unlocked)
 * If individual wallpapers are set, the icons will be the mini version of the wallpapers
 
-<a name=wallpaper>**9. Set different wallpapers for different desktops**</a>
+<a name=wallpaper>**10. Set different wallpapers for different desktops**</a>
 
 Right click on a desktop icon on the pager, and select "Set Wallpaper for Desktop X" and choose the image for the wallpaper.
 
 **Note:** This requires Plasma desktop widgets to stay unlocked. It's because KDE Plasma 5 doesn't support setting different wallpapers for different desktops (see the [bug entry](https://bugs.kde.org/show_bug.cgi?id=341143)), so KSmoothDock has to get around it by changing the wallpaper whenever the user changes their virtual desktop. And KDE Plasma 5 only allows the wallpaper to be changed programmatically if the desktop widgets are unlocked.
 
-<a name=clock>**10. Clock**</a>
+<a name=clock>**11. Clock**</a>
 
 To enable the clock, right click on the panel and select "Extra Components" then "Clock".
 
@@ -96,10 +109,14 @@ Clock features:
 * Left click on the clock shows calendar
 * Right click on the clock shows clock's context menu with 24/12 clock format option and date&time settings
 
-<a name=multiScreen>**11. Multi-screen**</a>
+<a name=multiScreen>**12. Multi-screen**</a>
 
 To set the screen that the panel resides on, right click on the panel and select "Screen".
 
-<a name=configLocation>**12. Config location**</a>
+<a name=configLocation>**13. Config location**</a>
 
 KSmoothDock's config directory is $HOME/.ksmoothdock
+
+<a name=FAQs>**14. FAQs**</a>
+
+For FAQs, please visit <a href="https://github.com/dangvd/ksmoothdock/wiki/FAQs">
