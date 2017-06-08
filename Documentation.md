@@ -74,6 +74,7 @@ This feature can be turned on/off from the context menu. If turned on, the dock 
 To edit the settings, right click on the panel and select "Settings". A config dialog will be displayed and you can change various settings such as minimum/maximum icon size, background color etc.
 
 <a name=applicationMenu>**8. Application Menu**</a>
+
 This is enabled by default, but to enable/disable it, right click on the panel and select "Extra Components" then "Application Menu".
 
 Features:
@@ -119,4 +120,4 @@ KSmoothDock's config directory is $HOME/.ksmoothdock
 
 <a name=FAQs>**14. FAQs**</a>
 
-For FAQs, please visit <a href="https://github.com/dangvd/ksmoothdock/wiki/FAQs">
+For FAQs, please visit [FAQs](https://github.com/dangvd/ksmoothdock/wiki/FAQs)
