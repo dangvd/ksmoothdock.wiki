@@ -33,8 +33,8 @@ You can either install from a binary package or from the source code package. Th
 
 **Option 2.** If you want to install from the **source code** (for example, if a package for your Linux distribution is not available), download the source code package and follow the steps below:
 
-First, make sure you have the required Qt 5 and KDE Frameworks 5 development packages installed. On Debian-based distributions, they can be installed by running:
-`sudo apt install extra-cmake-modules qtbase5-dev libkf5config-dev libkf5coreaddons-dev libkf5dbusaddons-dev libkf5i18n-dev libkf5iconthemes-dev libkf5xmlgui-dev libkf5widgetsaddons-dev libkf5windowsystem-dev`
+First, make sure you have the required Qt 5 and KDE Frameworks 5 development packages installed. On Debian-based distributions, they can be installed by running:  
+`$ sudo apt install extra-cmake-modules qtbase5-dev libkf5config-dev libkf5coreaddons-dev libkf5dbusaddons-dev libkf5i18n-dev libkf5iconthemes-dev libkf5xmlgui-dev libkf5widgetsaddons-dev libkf5windowsystem-dev`
 
 To build, extract the ksmoothdock-5.7.tar.gz file, then, from within the extracted ksmoothdock-5.7 directory, run:  
 `$ cmake src`  
