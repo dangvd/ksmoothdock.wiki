@@ -10,9 +10,10 @@
 [9. Pager](#pager)  
 [10. Set different wallpapers for different desktops](#wallpaper)  
 [11. Clock](#clock)  
-[12. Multi-screen](#multiScreen)  
-[13. Config location](#configLocation)  
-[14. FAQs](#FAQs)  
+[12. Multiple Panels](#multiPanel)  
+[13. Multi-screen](#multiScreen)  
+[14. Config location](#configLocation)  
+[15. FAQs](#FAQs)  
 
 <a name=whatIsKSmoothDock>**1. What is KSmoothDock**</a>
 
@@ -111,14 +112,20 @@ Clock features:
 * Left click on the clock shows calendar
 * Right click on the clock shows clock's context menu with 24/12 clock format option and date&time settings
 
-<a name=multiScreen>**12. Multi-screen**</a>
+<a name=multiPanel>**12. Multiple Panels**</a>
+
+You can add/clone/remove a panel from KSmoothDock's context menu.
+
+The panels share the same appearance settings (e.g. background color, icon min/max sizes) but can be configured individually otherwise (e.g. the components, the launchers, whether auto-hide is enabled).
+
+<a name=multiScreen>**13. Multi-screen**</a>
 
 To set the screen that the panel resides on, right click on the panel and select "Screen".
 
-<a name=configLocation>**13. Config location**</a>
+<a name=configLocation>**14. Config location**</a>
 
 KSmoothDock's config directory is $HOME/.ksmoothdock
 
-<a name=FAQs>**14. FAQs**</a>
+<a name=FAQs>**15. FAQs**</a>
 
 Please visit [FAQs](https://github.com/dangvd/ksmoothdock/wiki/FAQs)
