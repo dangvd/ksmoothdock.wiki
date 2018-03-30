@@ -4,7 +4,7 @@
 [3. Initial set-up](#initialSetUp)  
 [4. Edit launchers](#editLaunchers)  
 [5. Set the panel position on the screen](#panelPosition)  
-[6. Auto Hide](#autoHide)  
+[6. Panel Visibility](#panelVisibility)  
 [7. Settings](#settings)  
 [8. Application Menu](#applicationMenu)  
 [9. Pager](#pager)  
@@ -37,7 +37,7 @@ You can either install from a binary package or from the source code package. Th
 First, make sure you have the required Qt 5 and KDE Frameworks 5 development packages installed. On Debian-based distributions, they can be installed by running:  
 `$ sudo apt install extra-cmake-modules qtbase5-dev libkf5config-dev libkf5coreaddons-dev libkf5dbusaddons-dev libkf5i18n-dev libkf5iconthemes-dev libkf5xmlgui-dev libkf5widgetsaddons-dev libkf5windowsystem-dev`
 
-To build, extract the ksmoothdock-5.7.tar.gz file, then, from within the extracted ksmoothdock-5.7 directory, run:  
+To build, extract the ksmoothdock-5.9.tar.gz file, then, from within the extracted ksmoothdock-5.9 directory, run:  
 `$ cmake src`  
 `$ make`  
 
@@ -55,7 +55,7 @@ To uninstall, run:
 
 <a name=initialSetUp>**3. Initial set-up**</a>
 
-When KSmoothDock runs for the first time, a welcome dialog will be displayed. Select the initial panel position to start.
+When KSmoothDock runs for the first time, a welcome dialog will be displayed. Select the components and the initial position of your first panel to start.
 
 <a name=editLaunchers>**4. Edit launchers**</a>
 
@@ -67,13 +67,19 @@ KSmoothDock initially creates a set of default launchers. To edit them, right cl
 
 To set the panel position, right click on the panel and select "Position".
 
-<a name=autoHide>**6. Auto Hide**</a>
+<a name=panelVisibility>**6. Panel Visibility**</a>
 
-This feature can be turned on/off from the context menu. If turned on, the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
+To set the panel visibility, right click on the panel and select "Visibility".
 
-<a name=settings>**7. Settings**</a>
+There are 4 visibility options: Always Visible, Auto Hide, Windows Can Cover and Windows Go Below:
+- Always Visible: the dock is always visible and reserves part of the screen for itself.
+- Auto Hide: the dock hides itself when the user leaves it and shows itself when the user moves the mouse on the edge of the screen that the dock resides.
+- Windows Can Cover (i.e. Intellihide): allows maximized windows to cover a dock panel. If covered, the dock panel will show itself when the user moves the mouse to the edge of the screen that the dock resides.
+- Windows Go Below: doesn't reserve screen space but maximized windows will go below a dock, unless the window is set to "Keep Above Others"
 
-To edit the settings, right click on the panel and select "Settings". A config dialog will be displayed and you can change various settings such as minimum/maximum icon size, background color etc.
+<a name=settings>**7. Appearance Settings**</a>
+
+To edit the appearance settings, right click on the panel and select "Appearance Settings". A settings dialog will be displayed and you can change various settings such as minimum/maximum icon size, background color etc. The appearance settings will apply to all the dock panels.
 
 <a name=applicationMenu>**8. Application Menu**</a>
 
@@ -83,9 +89,11 @@ Features:
 * Traditional cascading application menu, organized by categories
 * Special menus/items such as Session, Power and Search (using krunner)
 * Consistent look with the dock
-* Automatically showing part of the screen to improve menu readability with translucent effect.
+* Automatically reserve screen space when showing to improve menu readability with translucent effect (this behaviour can be turned on/off)
 * Supporting drag action (dragging the menu items from the application menu to other destinations)
 * Automatically updating itself when the desktop entries have changed
+
+To configure the application menu, right click on the dock and select "Application Menu Settings". You can then set the name, the icon and whether to reserve screen space when showing.
 
 <a name=pager>**9. Pager**</a>
 
@@ -94,7 +102,7 @@ To enable the pager, right click on the panel and select "Extra Components" then
 Pager features:
 * Can be turned on/off from KSmoothDock's context menu
 * Clicking on a desktop icon switches to that virtual desktop, or, if it's already the current desktop, shows/hides the desktop
-* Can set different wallpapers for different desktops (this requires Plasma desktop widgets to stay unlocked)
+* Can set different wallpapers for different desktops and different screens (this requires Plasma desktop widgets to stay unlocked)
 * If individual wallpapers are set, the icons will be the mini version of the wallpapers
 
 <a name=wallpaper>**10. Set different wallpapers for different desktops**</a>
@@ -110,13 +118,13 @@ To enable the clock, right click on the panel and select "Extra Components" then
 Clock features:
 * Can be turned on/off from KSmoothDock's context menu
 * Left click on the clock shows calendar
-* Right click on the clock shows clock's context menu with 24/12 clock format option and date&time settings
+* Right click on the clock shows clock's context menu with 24/12 clock format option, date&time and font size settings
 
 <a name=multiPanel>**12. Multiple Panels**</a>
 
 You can add/clone/remove a panel from KSmoothDock's context menu.
 
-The panels share the same appearance settings (e.g. background color, icon min/max sizes) but can be configured individually otherwise (e.g. the components, the launchers, whether auto-hide is enabled).
+The panels share the same appearance settings (e.g. background color, icon min/max sizes) but can be configured individually otherwise (e.g. the components, the launchers, position, visibility).
 
 <a name=multiScreen>**13. Multi-screen**</a>
 
