@@ -10,7 +10,7 @@
 [9. Pager](#pager)  
 [10. Set different wallpapers for different desktops](#wallpaper)  
 [11. Clock](#clock)  
-[12. Multiple panels](#multiPanel)  
+[12. Multiple panels (Multiple docks)](#multiPanel)  
 [13. Multi-screen](#multiScreen)  
 [14. Config location](#configLocation)  
 [15. FAQs](#FAQs)  
