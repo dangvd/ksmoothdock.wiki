@@ -145,7 +145,10 @@ KSmoothDock's config directory is $HOME/.ksmoothdock
 **Autostart KSmoothDock in KDE Plasma desktop**
 
 When autostart KSmoothDock in the KDE Plasma desktop, you have to delay the autostart a bit so that the desktop is fully started. For example, use the following command in Autostart settings:
+
+```
 sleep 3 && ksmoothdock
+```
 
 **Having problems running KSmoothDock in Plasma 5.10+ on the side of the screen?**
 
