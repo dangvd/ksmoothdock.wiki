@@ -9,11 +9,13 @@
 [8. Application menu](#applicationMenu)  
 [9. Pager](#pager)  
 [10. Set different wallpapers for different desktops](#wallpaper)  
-[11. Clock](#clock)  
-[12. Multiple panels (Multiple docks)](#multiPanel)  
-[13. Multi-screen](#multiScreen)  
-[14. Config location](#configLocation)  
-[15. FAQs](#FAQs)  
+[11. Task Manager](#taskManager)  
+[12. Clock](#clock)  
+[13. Multiple panels (Multiple docks)](#multiPanel)  
+[14. Multi-screen](#multiScreen)  
+[15. Config location](#configLocation)  
+[16. Troubleshooting](#troubleshooting)  
+[17. FAQs](#FAQs)  
 
 <a name=whatIsKSmoothDock>**1. What is KSmoothDock**</a>
 
@@ -111,7 +113,11 @@ Right click on a desktop icon on the pager, and select "Set Wallpaper for Deskto
 
 **Note:** This requires Plasma desktop widgets to stay unlocked. It's because KDE Plasma 5 doesn't support setting different wallpapers for different desktops (see the [bug entry](https://bugs.kde.org/show_bug.cgi?id=341143)), so KSmoothDock has to get around it by changing the wallpaper whenever the user changes their virtual desktop. And KDE Plasma 5 only allows the wallpaper to be changed programmatically if the desktop widgets are unlocked.
 
-<a name=clock>**11. Clock**</a>
+<a name=taskManager>**11. Task Manager**</a>
+
+To be added.
+
+<a name=clock>**12. Clock**</a>
 
 To enable the clock, right click on the panel and select "Extra Components" then "Clock".
 
@@ -120,20 +126,31 @@ Clock features:
 * Left click on the clock shows calendar
 * Right click on the clock shows clock's context menu with 24/12 clock format option, date&time and font size settings
 
-<a name=multiPanel>**12. Multiple Panels**</a>
+<a name=multiPanel>**13. Multiple Panels**</a>
 
 You can add/clone/remove a panel from KSmoothDock's context menu.
 
 The panels share the same appearance settings (e.g. background color, icon min/max sizes) but can be configured individually otherwise (e.g. the components, the launchers, position, visibility).
 
-<a name=multiScreen>**13. Multi-screen**</a>
+<a name=multiScreen>**14. Multi-screen**</a>
 
 To set the screen that the panel resides on, right click on the panel and select "Screen".
 
-<a name=configLocation>**14. Config location**</a>
+<a name=configLocation>**15. Config location**</a>
 
 KSmoothDock's config directory is $HOME/.ksmoothdock
 
-<a name=FAQs>**15. FAQs**</a>
+<a name=troubleshooting>**16. Troubleshooting**</a>
+
+**Autostart KSmoothDock in KDE Plasma desktop**
+
+When autostart KSmoothDock in the KDE Plasma desktop, you have to delay the autostart a bit so that the desktop is fully started. For example, use the following command in Autostart settings:
+sleep 3 && ksmoothdock
+
+**Having problems running KSmoothDock in Plasma 5.10+ on the side of the screen?**
+
+Turning off Touch Screen support's edge swipe gesture (introduced in Plasma 5.10) should fix it.
+
+<a name=FAQs>**17. FAQs**</a>
 
 Please visit [FAQs](https://github.com/dangvd/ksmoothdock/wiki/FAQs)
