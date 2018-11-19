@@ -17,7 +17,3 @@ KSmoothDock depends on Qt 5 and KDE Frameworks 5 only so it does run on other de
 However, some features are currently only implemented for KDE Plasma 5, such as:
 - Setting different wallpapers for different desktops
 - Some of the application menu's special items (search, log out, reboot etc.) are tied to KDE Plasma 5's services.
-
-**3. Having problems running KSmoothDock in Plasma 5.10+ on the side of the screen?**
-
-Turning off Touch Screen support's edge swipe gesture (introduced in Plasma 5.10) should fix it.
