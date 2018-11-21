@@ -123,6 +123,7 @@ Features:
 - Standard settings such as show tasks from all desktops/screens or only the current one.
 - Only show tasks from the current activity to avoid accidentally switching activities.
 - Task manager can be turned on/off from the main context menu.
+- Right-click on the task manager shows the context menu for standard settings and icon override rules settings.
 
 <a name=clock>**12. Clock**</a>
 
