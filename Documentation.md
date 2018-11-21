@@ -115,7 +115,14 @@ Right click on a desktop icon on the pager, and select "Set Wallpaper for Deskto
 
 <a name=taskManager>**11. Task Manager**</a>
 
-To be added.
+To enable the task manager, right click on the panel and select "Extra Components" then "Task Manager".
+
+Features:
+- Task icons are sorted by program and creation time.
+- Can set up icon override rules to change the task icon depending on the program and task description, to help the user more easily identify the tasks belonging to the same program. For example, a Gmail Chrome window can be set to use a different icon from that of a YouTube Chrome window.
+- Standard settings such as show tasks from all desktops/screens or only the current one.
+- Only show tasks from the current activity to avoid accidentally switching activities.
+- Task manager can be turned on/off from the main context menu.
 
 <a name=clock>**12. Clock**</a>
 
