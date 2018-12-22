@@ -6,7 +6,7 @@ Personally, I prefer separating the launchers and the taskbar, and being able to
 
 KSmoothDock tries to improve lackluster virtual desktop support in KDE Plasma 5 such as adding the ability to set different wallpapers for different desktops.
 
-Second, KSmoothDock focuses on being simple and easy to use, and is not planning to integrate with Plasma widgets (as Latte Dock does). For example, to change the background transparency on KSmoothDock, you can just right click and set the transparency level in the Settings dialog.
+Secondly, KSmoothDock focuses on being simple and easy to use, and is not planning to integrate with Plasma widgets (as Latte Dock does). For example, to change the background transparency on KSmoothDock, you can just right click and set the transparency level in the Settings dialog.
 
 The differences are more of a personal taste though, so one might like one or the other.
 
