@@ -12,7 +12,7 @@ Screenshot 3: Active task highlighted.
 
 Screenshot 4: Appearance Settings dialog.
 
-![](https://cn.opendesktop.org/img/6/9/2/0/a830b7baf1185ee530d1b7354429d462469b.jpg)
+![](https://cn.opendesktop.org/img/5/4/d/0/9e8d402abd4e86666aa04fc654f0e281c96a.jpg)
 
 Screenshot 5: KSmoothDock with the context menu displayed.
 
