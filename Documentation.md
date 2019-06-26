@@ -159,7 +159,7 @@ When autostart KSmoothDock in the KDE Plasma desktop, you have to delay the auto
 
 Turning off Touch Screen support's edge swipe gesture (introduced in Plasma 5.10) should fix it.
 
-**Shaky animation when switching virtual desktops?
+**Shaky animation when switching virtual desktops?**
 
 Go to System Settings -> Desktop Behavior -> Desktop Effects -> Switching Animation and select Fade Desktop.
 
