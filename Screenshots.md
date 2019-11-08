@@ -1,19 +1,15 @@
 Screenshot 1: Three KSmoothDock panels running on the bottom, left and right of the screen with the parabolic zooming in action.
 
-![](https://cn.opendesktop.org/img/0/7/f/d/d94559f73b9b41fae5343e226f59270789d7.jpg)
+![](https://cn.opendesktop.org/img/a/e/b/5/1e4c7d262427ac11f6d16d3f5e4acc6d7d99.jpg)
 
-Screenshot 2: The application menu in action.
+Screenshot 2: KSmoothDock with the context menu displayed.
 
-![](https://cn.opendesktop.org/img/9/5/1/c/27c1b12b9d050b434b2389c62f044c9810e7.jpg)
+![](https://cn.opendesktop.org/img/8/8/6/7/dc291d491afd2378b6a5a2929dd001e635e5.jpg)
 
-Screenshot 3: Active task highlighted.
+Screenshot 3: Appearance Settings dialog.
 
-![](https://cn.opendesktop.org/img/c/6/a/5/604ae9bedebfe35c31e29d4f9afcb26e2c50.jpg)
+![](https://cn.opendesktop.org/img/5/f/0/e/f1177465f6a47f86f1207eb1ae4a429cb898.jpg)
 
-Screenshot 4: Appearance Settings dialog.
+Screenshot 4: Application Menu.
 
-![](https://cn.opendesktop.org/img/d/9/6/1/d84a433289e07bf0dd13601f57fb5b9157ef.jpg)
-
-Screenshot 5: KSmoothDock with the context menu displayed.
-
-![](https://cn.opendesktop.org/img/6/2/4/9/6936b81e36071e082c13bf0cb72e21231e5b.jpg)
+![](https://cn.opendesktop.org/img/a/4/8/8/4b3258460dd2af6e5222727d14da50c9c5fb.jpg)
