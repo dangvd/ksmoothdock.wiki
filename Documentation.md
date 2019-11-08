@@ -2,14 +2,14 @@
 [1. What is KSmoothDock](#whatIsKSmoothDock)  
 [2. How to install](#howToInstall)  
 [3. Initial set-up](#initialSetUp)  
-[4. Edit launchers](#editLaunchers)  
+[4. Programs](#programs)  
 [5. Set the panel position on the screen](#panelPosition)  
 [6. Panel visibility](#panelVisibility)  
 [7. Settings](#settings)  
 [8. Application menu](#applicationMenu)  
 [9. Pager](#pager)  
 [10. Set different wallpapers for different desktops](#wallpaper)  
-[11. Task Manager](#taskManager)  
+[11. Show Running Tasks](#showRunningTasks)  
 [12. Clock](#clock)  
 [13. Multiple panels (Multiple docks)](#multiPanel)  
 [14. Multi-screen](#multiScreen)  
@@ -19,11 +19,11 @@
 
 <a name=whatIsKSmoothDock>**1. What is KSmoothDock**</a>
 
-KSmoothDock is a cool desktop panel with parabolic zooming effect for KDE Plasma 5. While visually it is inspired by Mac OS X's Dock, it aims to follow the traditional Linux model of desktop panel with the application menu, launchers, the pager, the task manager, the system tray and the clock. Currently KSmoothDock supports all these components except the system tray.
+KSmoothDock is a cool desktop panel with parabolic zooming effect for KDE Plasma 5, with the focus on smooth zooming effect and being simple and easy to use.
 
 KSmoothDock is written in C++ and depends on Qt 5 and KDE Frameworks 5.
 
-Historical note: Past versions (1.x, 2.x, 3.x, 4.x) were written for KDE 3.
+Historical note: Versions 1.x to 4.x were written for KDE 3.
 
 <a name=howToInstall>**2. How to install**</a>
 
@@ -39,7 +39,7 @@ You can either install from a binary package or from the source code package. Th
 First, make sure you have the required Qt 5 and KDE Frameworks 5 development packages installed. On Debian-based distributions, they can be installed by running:  
 `$ sudo apt install extra-cmake-modules qtbase5-dev libkf5activities-dev libkf5config-dev libkf5coreaddons-dev libkf5dbusaddons-dev libkf5i18n-dev libkf5iconthemes-dev libkf5xmlgui-dev libkf5widgetsaddons-dev libkf5windowsystem-dev`
 
-To build, extract the ksmoothdock-5.11.tar.gz file, then, from within the extracted ksmoothdock-5.11 directory, run:  
+To build, extract the ksmoothdock-6.0.tar.gz file, then, from within the extracted ksmoothdock-6.0 directory, run:  
 `$ cmake src`  
 `$ make`  
 
@@ -59,19 +59,26 @@ To uninstall, run:
 
 When KSmoothDock runs for the first time, a welcome dialog will be displayed. Select the components and the initial position of your first panel to start.
 
-<a name=editLaunchers>**4. Edit launchers**</a>
+<a name=editLaunchers>**4. Programs**</a>
 
-KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The Edit Launchers dialog will be displayed and you can add/remove/edit launchers.
+The programs are combined launchers/tasks:
+- If there's no rounded square background around the icon, no current task (instance) of the program is running. You can left click on the icon to launch a new instance.
+- If there's a rounded square background around the icon, some instances of the program are running. You can shift left click on the icon to launch a new instance. Left clicking will active the instances, and cycle through them in case of multiple instances.
+- The active program has a brighter rounded square background.
+- You can pin a running task to make it a launcher on the dock, i.e. the icon will be there even if no instance is running.
+- You can unpin a program to make it disappear if no instance is running.
+
+KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The Edit Launchers dialog will be displayed and you can add/remove/edit launchers (in addition to the quick pin/unpin options).
 
 <a name=editLaunchers_dragAndDrop>**Drag and drop:**</a> You can use drag and drop within the launcher list to reorder the launchers, or drag and drop from an external source such as K Menu to create new launchers.
 
 <a name=panelPosition>**5. Set the panel position on the screen**</a>
 
-To set the panel position, right click on the panel and select "Position".
+To set the panel position, right click on the panel and select Panel Settings then "Position".
 
 <a name=panelVisibility>**6. Panel Visibility**</a>
 
-To set the panel visibility, right click on the panel and select "Visibility".
+To set the panel visibility, right click on the panel and select Panel Settings then "Visibility".
 
 There are 4 visibility options: Always Visible, Auto Hide, Windows Can Cover and Windows Go Below:
 - Always Visible: the dock is always visible and reserves part of the screen for itself.
@@ -81,11 +88,11 @@ There are 4 visibility options: Always Visible, Auto Hide, Windows Can Cover and
 
 <a name=settings>**7. Appearance Settings**</a>
 
-To edit the appearance settings, right click on the panel and select "Appearance Settings". A settings dialog will be displayed and you can change various settings such as minimum/maximum icon size, background color etc. The appearance settings will apply to all the dock panels.
+To edit the appearance settings, right click on the panel and select Panel Settings then "Appearance Settings". A settings dialog will be displayed and you can change various settings such as minimum/maximum icon size, background color etc. The appearance settings will apply to all the dock panels.
 
 <a name=applicationMenu>**8. Application Menu**</a>
 
-This is enabled by default, but to enable/disable it, right click on the panel and select "Extra Components" then "Application Menu".
+This is enabled by default, but to enable/disable it, right click on the panel and select Panel Settings then "Optional Features" then "Application Menu".
 
 Features:
 * Traditional cascading application menu, organized by categories
@@ -99,7 +106,7 @@ To configure the application menu, right click on the dock and select "Applicati
 
 <a name=pager>**9. Pager**</a>
 
-To enable the pager, right click on the panel and select "Extra Components" then "Pager".
+To enable the pager, right click on the panel and select Panel Settings then "Optional Features" then "Pager".
 
 Pager features:
 * Can be turned on/off from KSmoothDock's context menu
@@ -113,21 +120,13 @@ Right click on a desktop icon on the pager, and select "Set Wallpaper for Deskto
 
 **Note:** This requires Plasma desktop widgets to stay unlocked. It's because KDE Plasma 5 doesn't support setting different wallpapers for different desktops (see the [bug entry](https://bugs.kde.org/show_bug.cgi?id=341143)), so KSmoothDock has to get around it by changing the wallpaper whenever the user changes their virtual desktop. And KDE Plasma 5 only allows the wallpaper to be changed programmatically if the desktop widgets are unlocked.
 
-<a name=taskManager>**11. Task Manager**</a>
+<a name=showRunningTasks>**11. Show Running Tasks**</a>
 
-To enable the task manager, right click on the panel and select "Extra Components" then "Task Manager".
-
-Features:
-- Task icons are sorted by program and creation time.
-- Can set up icon override rules to change the task icon depending on the program and task description, to help the user more easily identify the tasks belonging to the same program. For example, a Gmail Chrome window can be set to use a different icon from that of a YouTube Chrome window.
-- Standard settings such as show tasks from all desktops/screens or only the current one.
-- Only show tasks from the current activity to avoid accidentally switching activities.
-- Task manager can be turned on/off from the main context menu.
-- Right-click on the task manager shows the context menu for standard settings and icon override rules settings.
+To enable the task manager, right click on the panel and select Panel Settings then "Optional Features" then "Show Running Tasks".
 
 <a name=clock>**12. Clock**</a>
 
-To enable the clock, right click on the panel and select "Extra Components" then "Clock".
+To enable the clock, right click on the panel and select Panel Settings then "Optional Features" then "Clock".
 
 Clock features:
 * Can be turned on/off from KSmoothDock's context menu
