@@ -59,7 +59,7 @@ To uninstall, run:
 
 When KSmoothDock runs for the first time, a welcome dialog will be displayed. Select the components and the initial position of your first panel to start.
 
-<a name=editLaunchers>**4. Programs**</a>
+<a name=programs>**4. Programs**</a>
 
 The programs are combined launchers/tasks:
 - If there's no rounded square background around the icon, no current task (instance) of the program is running. You can left click on the icon to launch a new instance.
