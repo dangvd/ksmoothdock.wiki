@@ -2,11 +2,7 @@
 
 The main differences are:
 - KSmoothDock focuses on having a smooth parabolic zooming effect.
-- KSmoothDock focuses on being simple and easy to use. For example, to change the background transparency on KSmoothDock, you can just right click and set the transparency level in the Settings dialog.
-- KSmoothDock aims to follow the traditional Linux model of desktop panel with application menu, launchers, pager, taskbar, system tray rather than Mac OS X's Dock's way of task management (that Latte Dock, Docky, Cairo Dock and Plank follow).
-
-Some further notes:
-- Personally, I prefer separating the launchers and the taskbar, and being able to quickly identify the tasks (e.g. with the taskbar, I can more easily distinguish between 2 Chrome windows). With Mac OS X's Dock, the difference between a launcher and a task is just a dot, and you can't see all the running tasks of the same application immediately. With KSmoothDock, even though the tasks are represented as icons, you can set up icon override rules so that the icon change depending on the window name (title). Thus if you have 3 browser windows open, 1 showing Gmail, 1 showing YouTube, 1 showing Facebook, they can have different icons on the taskbar and you can tell them apart right away without having to hover over the icons to see the description.
+- KSmoothDock focuses on being simple and easy to use. For example, to change the background transparency on KSmoothDock, you can just right click and set the transparency level in the Settings dialog. To keep it simple, KSmoothDock is not planning to integrate with Plasma widgets nor support addons/plugins.
 - KSmoothDock also tries to improve lackluster virtual desktop support in KDE Plasma 5 such as adding the ability to set different wallpapers for different desktops.
 
 The differences are more of a personal taste though, so one might like one or the other.
