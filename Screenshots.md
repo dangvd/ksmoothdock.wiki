@@ -1,8 +1,8 @@
-Screenshot 1: Three KSmoothDock panels running on the bottom, left and right of the screen with the parabolic zooming in action.
+Screenshot 1: Parabolic zooming in action.
 
-![](https://cn.opendesktop.org/img/a/e/b/5/1e4c7d262427ac11f6d16d3f5e4acc6d7d99.jpg)
+![](https://cdn.pling.com/img/6/9/e/7/5b116e0aa33a190e5d76001bd2cc9303434e.jpg)
 
-Screenshot 2: KSmoothDock with the context menu displayed.
+Screenshot 2: KSmoothDock with multiple (3) dock panels and the context menu displayed.
 
 ![](https://cn.opendesktop.org/img/8/8/6/7/dc291d491afd2378b6a5a2929dd001e635e5.jpg)
 
