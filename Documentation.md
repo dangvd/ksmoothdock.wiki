@@ -68,7 +68,7 @@ The programs are combined launchers/tasks:
 - You can pin a running task to make it a launcher on the dock, i.e. the icon will be there even if no instance is running.
 - You can unpin a program to make it disappear if no instance is running.
 
-KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The Edit Launchers dialog will be displayed and you can add/remove/edit launchers (in addition to the quick pin/unpin options).
+KSmoothDock initially creates a set of default launchers. To edit them, right click on the KSmoothDock panel and select "Edit Launchers". The Edit Launchers dialog will be displayed and you can add/remove/edit launchers (in addition to the quick pin/unpin options). The dialog supports a variety of options for launchers, including special ones such as show desktop, links to folders, lock the screen, separators and more.
 
 <a name=editLaunchers_dragAndDrop>**Drag and drop:**</a> You can use drag and drop within the launcher list to reorder the launchers, or drag and drop from an external source such as K Menu to create new launchers.
 
